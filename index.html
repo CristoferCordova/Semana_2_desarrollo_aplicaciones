@@ -4,118 +4,500 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cristofer Córdova - Desarrollador Web Freelance</title>
+
+    <!-- Tipografías de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS vía CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Iconos de Bootstrap vía CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Hojas de estilo CSS3 personalizadas externas -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
 </head>
 <body>
 
     <!-- Encabezado principal del sitio web -->
-    <header>
-        <h1>Cristofer Córdova | Desarrollo Web Freelance</h1>
-        <p>Soluciones digitales, sitios web institucionales y aplicaciones web a medida</p>
+    <header class="site-header">
+        <!-- Menú de navegación responsivo con Bootstrap -->
+        <nav class="navbar navbar-expand-lg navbar-dark navbar-custom" aria-label="Navegación principal">
+            <div class="container">
+                <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#inicio">
+                    <i class="bi bi-code-slash text-accent-light"></i>
+                    <span>Cristofer Córdova</span>
+                </a>
 
-        <!-- Menu de navegacion con enlaces internos -->
-        <nav>
-            <ul>
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#quienes-somos">Quiénes Somos</a></li>
-                <li><a href="#servicios">Servicios o Productos</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-            </ul>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Mostrar u ocultar menú de navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-2">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#inicio">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#quienes-somos">Quiénes Somos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#servicios">Servicios o Productos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacto">Contacto</a>
+                        </li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-accent btn-sm ms-lg-3 mt-2 mt-lg-0 px-3">Cotizar proyecto</a>
+                </div>
+            </div>
         </nav>
+
+        <!-- Banner principal (Hero) dentro del header -->
+        <div class="hero-section text-center text-white">
+            <div class="container py-5">
+                <span class="badge rounded-pill hero-badge mb-3 px-3 py-2">
+                    <i class="bi bi-geo-alt-fill me-1"></i> Desarrollo Web Freelance · Quito, Ecuador
+                </span>
+                <h1 class="display-5 fw-bold hero-title mb-3">Cristofer Córdova | Desarrollo Web Freelance</h1>
+                <p class="lead hero-subtitle mx-auto mb-4">Soluciones digitales, sitios web institucionales y aplicaciones web a medida</p>
+                <div class="d-flex flex-wrap justify-content-center gap-3">
+                    <a href="#servicios" class="btn btn-accent btn-lg px-4">
+                        <i class="bi bi-grid-1x2-fill me-2"></i>Ver servicios
+                    </a>
+                    <a href="#contacto" class="btn btn-outline-light btn-lg px-4">
+                        <i class="bi bi-envelope-fill me-2"></i>Contáctame
+                    </a>
+                </div>
+            </div>
+        </div>
     </header>
 
-    <!-- Contenido principal de la pagina -->
+    <!-- Contenido principal de la página -->
     <main>
 
-        <!-- Seccion Inicio -->
-        <section id="inicio">
-            <h2>Inicio</h2>
-            <p>Bienvenido a mi portafolio profesional de desarrollo web freelance. Ayudo a emprendedores, profesionales independientes y empresas a consolidar su presencia digital mediante páginas web modernas, rápidas, accesibles y adaptadas a cualquier dispositivo.</p>
+        <!-- Sección Inicio -->
+        <section id="inicio" class="section-padding bg-surface">
+            <div class="container">
+                <div class="row justify-content-center text-center mb-4">
+                    <div class="col-12 col-lg-9">
+                        <span class="section-eyebrow">Bienvenido</span>
+                        <h2 class="section-title mb-3">Inicio</h2>
+                        <p class="lead text-secondary mb-0">
+                            Bienvenido a mi portafolio profesional de desarrollo web freelance. Ayudo a emprendedores, profesionales independientes y empresas a consolidar su presencia digital mediante páginas web modernas, rápidas, accesibles y adaptadas a cualquier dispositivo.
+                        </p>
+                    </div>
+                </div>
 
-            <article>
-                <h3>Enfoque de desarrollo</h3>
-                <p>Cada proyecto se construye aplicando estándares actuales de HTML5, estructura semántica limpia y optimización de rendimiento para garantizar una excelente experiencia de usuario desde el primer día.</p>
-            </article>
+                <!-- Artículo destacado con el enfoque de desarrollo -->
+                <article class="focus-banner card border-0 shadow-sm p-3 mb-4">
+                    <div class="card-body">
+                        <div class="row align-items-center g-4">
+                            <div class="col-12 col-lg-8">
+                                <h3 class="h4 fw-bold mb-2">
+                                    <i class="bi bi-stars text-accent me-2"></i>Enfoque de desarrollo
+                                </h3>
+                                <p class="text-secondary mb-0">
+                                    Cada proyecto se construye aplicando estándares actuales de HTML5, estructura semántica limpia y optimización de rendimiento para garantizar una excelente experiencia de usuario desde el primer día.
+                                </p>
+                            </div>
+                            <div class="col-12 col-lg-4 text-lg-end">
+                                <a href="#quienes-somos" class="btn btn-outline-accent">
+                                    Conoce más <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tres pilares rápidos usando la clase literal col y grillas responsivas -->
+                <div class="row row-cols-1 row-cols-md-3 g-3 text-center">
+                    <div class="col">
+                        <div class="highlight-box p-3 h-100">
+                            <i class="bi bi-filetype-html highlight-icon"></i>
+                            <h3 class="h6 fw-bold mt-2 mb-1">HTML5 Semántico</h3>
+                            <p class="small text-secondary mb-0">Código limpio, ordenado y fácil de mantener.</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="highlight-box p-3 h-100">
+                            <i class="bi bi-phone-fill highlight-icon"></i>
+                            <h3 class="h6 fw-bold mt-2 mb-1">Diseño Responsivo</h3>
+                            <p class="small text-secondary mb-0">Visualización óptima en celular, tablet y computadora.</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="highlight-box p-3 h-100">
+                            <i class="bi bi-speedometer2 highlight-icon"></i>
+                            <h3 class="h6 fw-bold mt-2 mb-1">Rendimiento y Claridad</h3>
+                            <p class="small text-secondary mb-0">Carga ágil pensada para generar confianza digital.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
 
-        <hr>
+        <!-- Sección Quiénes Somos (más de 100 palabras e imagen responsiva) -->
+        <section id="quienes-somos" class="section-padding">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-12 col-lg-6">
+                        <span class="section-eyebrow">Sobre el proyecto</span>
+                        <h2 class="section-title mb-3">Quiénes Somos</h2>
+                        <p class="text-secondary">
+                            Somos un estudio independiente de desarrollo web freelance liderado por Cristofer Córdova desde Quito, Ecuador, enfocado en diseñar y construir soluciones digitales modernas, funcionales y adaptadas a las necesidades de emprendedores, profesionales y pequeñas empresas. Nuestro proyecto nace con el propósito de impulsar la presencia en línea de negocios locales y regionales mediante sitios web rápidos, responsivos y estructurados bajo estándares actuales de HTML5 y buenas prácticas de desarrollo. Trabajamos de forma cercana con cada cliente, analizando sus objetivos comerciales para transformar ideas en plataformas web claras, seguras y fáciles de administrar. Creemos que una página web bien desarrollada es una herramienta estratégica para generar confianza, atraer nuevos clientes y optimizar procesos de comunicación digital.
+                        </p>
+                        <p class="text-secondary mb-4">
+                            Además, acompañamos todo el ciclo de vida del proyecto web, desde la planificación de la estructura y el diseño de interfaz hasta la publicación en línea y el mantenimiento continuo, asegurando compatibilidad con dispositivos móviles y una experiencia de navegación intuitiva para cada usuario.
+                        </p>
+                        <div class="d-flex flex-wrap gap-3">
+                            <div class="stat-pill px-3 py-2">
+                                <span class="fw-bold text-accent">100%</span>
+                                <span class="small text-secondary d-block">Adaptable a móviles</span>
+                            </div>
+                            <div class="stat-pill px-3 py-2">
+                                <span class="fw-bold text-accent">5–10 días</span>
+                                <span class="small text-secondary d-block">Entrega estimada</span>
+                            </div>
+                            <div class="stat-pill px-3 py-2">
+                                <span class="fw-bold text-accent">Ecuador</span>
+                                <span class="small text-secondary d-block">Atención remota</span>
+                            </div>
+                        </div>
+                    </div>
 
-        <!-- Seccion Quienes Somos (mas de 100 palabras e imagen relacionada) -->
-        <section id="quienes-somos">
-            <h2>Quiénes Somos</h2>
-            <p>Somos un estudio independiente de desarrollo web freelance liderado por Cristofer Córdova desde Quito, Ecuador, enfocado en diseñar y construir soluciones digitales modernas, funcionales y adaptadas a las necesidades de emprendedores, profesionales y pequeñas empresas. Nuestro proyecto nace con el propósito de impulsar la presencia en línea de negocios locales y regionales mediante sitios web rápidos, responsivos y estructurados bajo estándares actuales de HTML5 y buenas prácticas de desarrollo. Trabajamos de forma cercana con cada cliente, analizando sus objetivos comerciales para transformar ideas en plataformas web claras, seguras y fáciles de administrar. Creemos que una página web bien desarrollada es una herramienta estratégica para generar confianza, atraer nuevos clientes y optimizar procesos de comunicación digital.</p>
-            <p>Además, acompañamos todo el ciclo de vida del proyecto web, desde la planificación de la estructura y el diseño de interfaz hasta la publicación en línea y el mantenimiento continuo, asegurando compatibilidad con dispositivos móviles y una experiencia de navegación intuitiva para cada usuario.</p>
-
-            <!-- Imagen relacionada con el proyecto -->
-            <figure>
-                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="Espacio de trabajo de desarrollo web con computadora portátil y código fuente" width="600">
-                <figcaption>Desarrollo y diseño de soluciones web modernas desde Quito, Ecuador.</figcaption>
-            </figure>
+                    <div class="col-12 col-lg-6">
+                        <figure class="about-figure m-3 m-lg-0">
+                            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="Espacio de trabajo de desarrollo web con computadora portátil y código fuente" class="img-fluid rounded-4 shadow about-img">
+                            <figcaption class="figure-caption text-center mt-2">
+                                Desarrollo y diseño de soluciones web modernas desde Quito, Ecuador.
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
         </section>
 
-        <hr>
+        <!-- Sección Servicios o Productos con tarjetas de Bootstrap -->
+        <section id="servicios" class="section-padding bg-surface">
+            <div class="container">
+                <div class="row justify-content-center text-center mb-5">
+                    <div class="col-12 col-lg-8">
+                        <span class="section-eyebrow">Catálogo</span>
+                        <h2 class="section-title mb-3">Servicios o Productos</h2>
+                        <p class="text-secondary mb-0">
+                            Ofrezco un catálogo integral de servicios tecnológicos orientados a cubrir distintas etapas de digitalización:
+                        </p>
+                    </div>
+                </div>
 
-        <!-- Seccion Servicios o Productos con lista ul y li -->
-        <section id="servicios">
-            <h2>Servicios o Productos</h2>
-            <p>Ofrezco un catálogo integral de servicios tecnológicos orientados a cubrir distintas etapas de digitalización:</p>
+                <!-- Grilla de 6 tarjetas de servicios -->
+                <div class="row g-4 mb-5">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card service-card h-100 p-3">
+                            <div class="card-body d-flex flex-column">
+                                <div class="service-icon mb-3">
+                                    <i class="bi bi-building"></i>
+                                </div>
+                                <h3 class="card-title h5 fw-bold">Diseño y Desarrollo de Páginas Web Institucionales</h3>
+                                <p class="card-text text-secondary flex-grow-1">Creación de sitios informativos y corporativos estructurados con HTML5 semántico.</p>
+                                <a href="#contacto" class="btn btn-outline-accent btn-sm mt-3 align-self-start">Solicitar información</a>
+                            </div>
+                        </article>
+                    </div>
 
-            <ul>
-                <li><strong>Diseño y Desarrollo de Páginas Web Institucionales:</strong> Creación de sitios informativos y corporativos estructurados con HTML5 semántico.</li>
-                <li><strong>Desarrollo de Landing Pages:</strong> Páginas de aterrizaje optimizadas para campañas comerciales, lanzamiento de productos y captación de clientes.</li>
-                <li><strong>Sitios Web Responsivos (Mobile-First):</strong> Adaptación visual y funcional para computadoras, tabletas y teléfonos inteligentes.</li>
-                <li><strong>Mantenimiento y Actualización Web:</strong> Optimización de contenido, corrección de errores, mejoras de velocidad y actualización estructural de sitios existentes.</li>
-                <li><strong>Integración de Formularios y Canales de Contacto:</strong> Conexión directa con correo electrónico, WhatsApp y redes sociales para atención inmediata.</li>
-                <li><strong>Despliegue y Publicación en la Nube:</strong> Configuración de repositorios en GitHub, alojamiento web y gestión básica de dominios.</li>
-            </ul>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card service-card h-100 p-3">
+                            <div class="card-body d-flex flex-column">
+                                <div class="service-icon mb-3">
+                                    <i class="bi bi-rocket-takeoff"></i>
+                                </div>
+                                <h3 class="card-title h5 fw-bold">Desarrollo de Landing Pages</h3>
+                                <p class="card-text text-secondary flex-grow-1">Páginas de aterrizaje optimizadas para campañas comerciales, lanzamiento de productos y captación de clientes.</p>
+                                <a href="#contacto" class="btn btn-outline-accent btn-sm mt-3 align-self-start">Solicitar información</a>
+                            </div>
+                        </article>
+                    </div>
 
-            <article>
-                <h3>Video informativo sobre desarrollo web</h3>
-                <p>Conoce los fundamentos del desarrollo web con HTML5 y cómo se estructura un sitio profesional:</p>
-                <!-- Video de YouTube incrustado mediante iframe -->
-                <iframe width="560" height="315" src="https://www.youtube.com/embed/UB1O30fR-EE" title="Fundamentos de desarrollo web con HTML5" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-            </article>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card service-card h-100 p-3">
+                            <div class="card-body d-flex flex-column">
+                                <div class="service-icon mb-3">
+                                    <i class="bi bi-laptop"></i>
+                                </div>
+                                <h3 class="card-title h5 fw-bold">Sitios Web Responsivos (Mobile-First)</h3>
+                                <p class="card-text text-secondary flex-grow-1">Adaptación visual y funcional para computadoras, tabletas y teléfonos inteligentes.</p>
+                                <a href="#contacto" class="btn btn-outline-accent btn-sm mt-3 align-self-start">Solicitar información</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card service-card h-100 p-3">
+                            <div class="card-body d-flex flex-column">
+                                <div class="service-icon mb-3">
+                                    <i class="bi bi-tools"></i>
+                                </div>
+                                <h3 class="card-title h5 fw-bold">Mantenimiento y Actualización Web</h3>
+                                <p class="card-text text-secondary flex-grow-1">Optimización de contenido, corrección de errores, mejoras de velocidad y actualización estructural de sitios existentes.</p>
+                                <a href="#contacto" class="btn btn-outline-accent btn-sm mt-3 align-self-start">Solicitar información</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card service-card h-100 p-3">
+                            <div class="card-body d-flex flex-column">
+                                <div class="service-icon mb-3">
+                                    <i class="bi bi-chat-dots"></i>
+                                </div>
+                                <h3 class="card-title h5 fw-bold">Integración de Formularios y Canales de Contacto</h3>
+                                <p class="card-text text-secondary flex-grow-1">Conexión directa con correo electrónico, WhatsApp y redes sociales para atención inmediata.</p>
+                                <a href="#contacto" class="btn btn-outline-accent btn-sm mt-3 align-self-start">Solicitar información</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card service-card h-100 p-3">
+                            <div class="card-body d-flex flex-column">
+                                <div class="service-icon mb-3">
+                                    <i class="bi bi-cloud-upload"></i>
+                                </div>
+                                <h3 class="card-title h5 fw-bold">Despliegue y Publicación en la Nube</h3>
+                                <p class="card-text text-secondary flex-grow-1">Configuración de repositorios en GitHub, alojamiento web y gestión básica de dominios.</p>
+                                <a href="#contacto" class="btn btn-outline-accent btn-sm mt-3 align-self-start">Solicitar información</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Lista resumen conservando estructura ul/li de la Semana 3 -->
+                <div class="card border-0 shadow-sm p-3 mb-5">
+                    <div class="card-body">
+                        <h3 class="h5 fw-bold mb-3">Beneficios incluidos en cada entrega</h3>
+                        <ul class="included-list row row-cols-1 row-cols-md-2 g-2 mb-0 ps-3">
+                            <li class="col">Estructura HTML5 semántica validada y ordenada.</li>
+                            <li class="col">Estilos CSS3 personalizados y componentes Bootstrap.</li>
+                            <li class="col">Diseño adaptado a celulares, tablets y computadoras.</li>
+                            <li class="col">Publicación y control de versiones con GitHub Pages.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Video informativo de YouTube incrustado de forma responsiva -->
+                <article class="card border-0 shadow-sm p-3">
+                    <div class="card-body">
+                        <div class="row align-items-center g-4">
+                            <div class="col-12 col-lg-5">
+                                <span class="section-eyebrow">Recurso multimedia</span>
+                                <h3 class="h4 fw-bold mb-2">Video informativo sobre desarrollo web</h3>
+                                <p class="text-secondary mb-3">
+                                    Conoce los fundamentos del desarrollo web con HTML5 y cómo se estructura un sitio profesional.
+                                </p>
+                                <a href="https://www.youtube.com/watch?v=UB1O30fR-EE" target="_blank" rel="noopener noreferrer" class="btn btn-outline-accent btn-sm">
+                                    <i class="bi bi-youtube me-1"></i>Ver en YouTube
+                                </a>
+                            </div>
+                            <div class="col-12 col-lg-7">
+                                <div class="ratio ratio-16x9 rounded-3 overflow-hidden shadow-sm">
+                                    <iframe src="https://www.youtube.com/embed/UB1O30fR-EE" title="Fundamentos de desarrollo web con HTML5" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
         </section>
 
-        <hr>
+        <!-- Sección Contacto con información estilizada y formulario -->
+        <section id="contacto" class="section-padding">
+            <div class="container">
+                <div class="row justify-content-center text-center mb-5">
+                    <div class="col-12 col-lg-8">
+                        <span class="section-eyebrow">Hablemos</span>
+                        <h2 class="section-title mb-3">Contacto</h2>
+                        <p class="text-secondary mb-0">
+                            Si deseas cotizar un proyecto web o solicitar asesoría personalizada, puedes comunicarte directamente a través de los siguientes medios o enviarme un mensaje mediante el formulario.
+                        </p>
+                    </div>
+                </div>
 
-        <!-- Seccion Contacto -->
-        <section id="contacto">
-            <h2>Contacto</h2>
-            <p>Si deseas cotizar un proyecto web o solicitar asesoría personalizada, puedes comunicarte directamente a través de los siguientes medios:</p>
+                <div class="row g-4 align-items-stretch">
+                    <!-- Columna de datos de contacto y enlaces -->
+                    <div class="col-12 col-lg-5">
+                        <div class="card contact-info-card h-100 p-3">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="h5 fw-bold mb-4">Información de contacto</h3>
 
-            <ul>
-                <li><strong>Responsable:</strong> Cristofer Córdova</li>
-                <li><strong>Correo electrónico:</strong> <a href="mailto:cm.cordovao@uea.edu.ec">cm.cordovao@uea.edu.ec</a></li>
-                <li><strong>Teléfono:</strong> <a href="tel:+593991234567">+593 99 123 4567</a></li>
-                <li><strong>Ubicación:</strong> Quito, Ecuador</li>
-            </ul>
+                                <ul class="list-unstyled contact-details mb-4">
+                                    <li class="d-flex align-items-start gap-3 mb-3">
+                                        <span class="contact-badge"><i class="bi bi-person-fill"></i></span>
+                                        <div>
+                                            <span class="small text-muted d-block">Responsable</span>
+                                            <strong>Cristofer Córdova</strong>
+                                        </div>
+                                    </li>
+                                    <li class="d-flex align-items-start gap-3 mb-3">
+                                        <span class="contact-badge"><i class="bi bi-envelope-fill"></i></span>
+                                        <div>
+                                            <span class="small text-muted d-block">Correo electrónico</span>
+                                            <a href="mailto:cm.cordovao@uea.edu.ec" class="contact-link">cm.cordovao@uea.edu.ec</a>
+                                        </div>
+                                    </li>
+                                    <li class="d-flex align-items-start gap-3 mb-3">
+                                        <span class="contact-badge"><i class="bi bi-telephone-fill"></i></span>
+                                        <div>
+                                            <span class="small text-muted d-block">Teléfono</span>
+                                            <a href="tel:+593991234567" class="contact-link">+593 99 123 4567</a>
+                                        </div>
+                                    </li>
+                                    <li class="d-flex align-items-start gap-3">
+                                        <span class="contact-badge"><i class="bi bi-geo-alt-fill"></i></span>
+                                        <div>
+                                            <span class="small text-muted d-block">Ubicación</span>
+                                            <strong>Quito, Ecuador</strong>
+                                        </div>
+                                    </li>
+                                </ul>
 
-            <h3>Redes sociales y portafolio</h3>
-            <ul>
-                <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-                <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-                <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-            </ul>
+                                <!-- Botones de acción directa -->
+                                <div class="d-grid gap-2 mb-4">
+                                    <a href="mailto:cm.cordovao@uea.edu.ec" class="btn btn-accent">
+                                        <i class="bi bi-envelope-at me-2"></i>Enviar correo directo
+                                    </a>
+                                    <a href="https://www.google.com/maps/search/?api=1&query=Quito+Ecuador" target="_blank" rel="noopener noreferrer" class="btn btn-outline-accent">
+                                        <i class="bi bi-map me-2"></i>Ver ubicación en el mapa
+                                    </a>
+                                </div>
+
+                                <!-- Redes sociales y portafolio -->
+                                <div class="mt-auto">
+                                    <h4 class="h6 fw-bold mb-3">Redes sociales y portafolio</h4>
+                                    <div class="d-flex flex-wrap gap-2">
+                                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-social">
+                                            <i class="bi bi-github me-1"></i>GitHub
+                                        </a>
+                                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="btn btn-social">
+                                            <i class="bi bi-linkedin me-1"></i>LinkedIn
+                                        </a>
+                                        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn-social">
+                                            <i class="bi bi-instagram me-1"></i>Instagram
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Columna del formulario de contacto -->
+                    <div class="col-12 col-lg-7">
+                        <div class="card contact-form-card h-100 p-3">
+                            <div class="card-body">
+                                <h3 class="h5 fw-bold mb-4">Envíame un mensaje</h3>
+
+                                <div id="formAlert" class="alert alert-success d-none" role="alert">
+                                    <i class="bi bi-check-circle-fill me-2"></i>
+                                    <span id="formAlertText"></span>
+                                </div>
+
+                                <form id="contactForm" action="mailto:cm.cordovao@uea.edu.ec" method="post" enctype="text/plain">
+                                    <div class="row g-3">
+                                        <div class="col-12 col-md-6">
+                                            <label for="nombre" class="form-label fw-medium">Nombre completo</label>
+                                            <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Ej. Ana Pérez" required>
+                                        </div>
+                                        <div class="col-12 col-md-6">
+                                            <label for="correo" class="form-label fw-medium">Correo electrónico</label>
+                                            <input type="email" class="form-control" id="correo" name="correo" placeholder="nombre@ejemplo.com" required>
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="asunto" class="form-label fw-medium">Asunto</label>
+                                            <input type="text" class="form-control" id="asunto" name="asunto" placeholder="Ej. Cotización de página web institucional" required>
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="mensaje" class="form-label fw-medium">Mensaje</label>
+                                            <textarea class="form-control" id="mensaje" name="mensaje" rows="5" placeholder="Cuéntame brevemente qué tipo de sitio web necesitas y tus objetivos..." required></textarea>
+                                        </div>
+                                        <div class="col-12">
+                                            <button type="submit" class="btn btn-accent btn-lg w-100">
+                                                <i class="bi bi-send-fill me-2"></i>Enviar mensaje
+                                            </button>
+                                            <p class="form-text text-center mt-2 mb-0">
+                                                Formulario de demostración estático (GitHub Pages). Para envío directo puedes usar el botón de correo.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
 
     </main>
 
-    <hr>
-
-    <!-- Informacion complementaria en etiqueta aside -->
-    <aside>
-        <h2>Información Complementaria y Promociones</h2>
-        <p><strong>Promoción vigente:</strong> 15% de descuento en el desarrollo de tu primera página web institucional o landing page para emprendimientos locales en Ecuador.</p>
-        <p><strong>Horario de atención:</strong> Lunes a viernes de 08:30 a 18:00 (hora de Ecuador). Atención remota para todo el país y reuniones virtuales previa cita.</p>
-        <p><strong>Tiempo estimado de entrega:</strong> Entre 5 y 10 días hábiles según el alcance del proyecto.</p>
+    <!-- Información complementaria en etiqueta aside -->
+    <aside class="aside-section py-4" aria-label="Información complementaria y promociones">
+        <div class="container">
+            <div class="aside-card p-3 m-3">
+                <h2 class="h4 fw-bold text-center mb-4">
+                    <i class="bi bi-megaphone-fill text-accent-light me-2"></i>Información Complementaria y Promociones
+                </h2>
+                <div class="row row-cols-1 row-cols-md-3 g-3 text-center">
+                    <div class="col">
+                        <div class="aside-item p-3 h-100">
+                            <i class="bi bi-percent aside-icon mb-2"></i>
+                            <h3 class="h6 fw-bold">Promoción vigente</h3>
+                            <p class="small mb-0">15% de descuento en el desarrollo de tu primera página web institucional o landing page para emprendimientos locales en Ecuador.</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="aside-item p-3 h-100">
+                            <i class="bi bi-clock-fill aside-icon mb-2"></i>
+                            <h3 class="h6 fw-bold">Horario de atención</h3>
+                            <p class="small mb-0">Lunes a viernes de 08:30 a 18:00 (hora de Ecuador). Atención remota para todo el país y reuniones virtuales previa cita.</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="aside-item p-3 h-100">
+                            <i class="bi bi-calendar-check-fill aside-icon mb-2"></i>
+                            <h3 class="h6 fw-bold">Tiempo estimado de entrega</h3>
+                            <p class="small mb-0">Entre 5 y 10 días hábiles según el alcance del proyecto.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </aside>
 
-    <hr>
-
-    <!-- Pie de pagina con nombre del estudiante, asignatura y anio -->
-    <footer>
-        <p>&copy; 2026 - Cristofer Miguel Córdova Ortega | Asignatura: Desarrollo de Aplicaciones Web | Quito, Ecuador</p>
+    <!-- Pie de página con nombre del estudiante, asignatura y año -->
+    <footer class="site-footer text-center py-4">
+        <div class="container">
+            <p class="mb-1 fw-medium">&copy; 2026 - Cristofer Miguel Córdova Ortega | Asignatura: Desarrollo de Aplicaciones Web | Quito, Ecuador</p>
+            <p class="small footer-note mb-0">Proyecto Integrador U1 · HTML5, CSS3 y Bootstrap 5</p>
+        </div>
     </footer>
 
+    <!-- Bootstrap 5 JS Bundle vía CDN (necesario para menú desplegable responsivo) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Script ligero para mostrar confirmación visual en el formulario de contacto -->
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function (event) {
+            event.preventDefault();
+            const nombre = document.getElementById('nombre').value.trim();
+            const alertBox = document.getElementById('formAlert');
+            const alertText = document.getElementById('formAlertText');
+
+            alertText.textContent = '¡Gracias, ' + (nombre || 'visitante') + '! Tu mensaje fue registrado correctamente como demostración. También puedes escribirme a cm.cordovao@uea.edu.ec.';
+            alertBox.classList.remove('d-none');
+            this.reset();
+        });
+    </script>
 </body>
 </html>

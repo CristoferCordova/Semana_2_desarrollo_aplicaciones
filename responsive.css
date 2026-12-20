@@ -1,0 +1,79 @@
+/* ==========================================================================
+   responsive.css - Adaptación responsiva mediante Media Queries
+   Proyecto: Cristofer Córdova - Desarrollador Web Freelance (UEA Semana 4)
+   ========================================================================== */
+
+/* Tablets y pantallas medianas (<= 991.98px) */
+@media (max-width: 991.98px) {
+    .section-padding {
+        padding-top: 3.5rem;
+        padding-bottom: 3.5rem;
+    }
+
+    .navbar-custom .navbar-collapse {
+        background-color: rgba(15, 23, 42, 0.92);
+        border-radius: 0.75rem;
+        padding: 1rem;
+        margin-top: 0.75rem;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .hero-section {
+        padding-top: 1.75rem;
+        padding-bottom: 2.25rem;
+    }
+
+    .hero-title {
+        font-size: 2.15rem;
+    }
+}
+
+/* Celulares en horizontal y pantallas pequeñas (<= 767.98px) */
+@media (max-width: 767.98px) {
+    .section-padding {
+        padding-top: 2.75rem;
+        padding-bottom: 2.75rem;
+    }
+
+    .hero-title {
+        font-size: 1.75rem;
+        line-height: 1.25;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+
+    .stat-pill {
+        flex: 1 1 100px;
+        text-align: center;
+    }
+
+    .aside-card {
+        margin: 0.5rem 0 !important;
+    }
+}
+
+/* Celulares compactos (<= 575.98px) */
+@media (max-width: 575.98px) {
+    .hero-section .btn-lg {
+        width: 100%;
+    }
+
+    .section-title {
+        font-size: 1.65rem;
+    }
+
+    .service-card .card-body {
+        padding: 0.75rem;
+    }
+
+    .btn-social {
+        flex: 1 1 auto;
+        text-align: center;
+    }
+
+    .site-footer p {
+        font-size: 0.85rem;
+    }
+}
